@@ -29,8 +29,6 @@ Roles balance and bug-fix patches have been migrated to Noelle's Roles itself.
 
 ## Wathe Plus Function
 
-- Add visual stamina bar display
-
 - Jump can be allowed when not in game
 
 - Auto join voice chat group for spectators

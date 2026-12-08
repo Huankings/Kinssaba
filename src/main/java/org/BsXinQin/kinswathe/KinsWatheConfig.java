@@ -14,9 +14,6 @@ public class KinsWatheConfig {
     @SerialEntry(comment = "Starting cooldown and game safe time (in seconds).")
     public int StartingCooldown = GameConstants.getInTicks(0,30) / 20;
 
-    @SerialEntry(comment = "Whether to enable staminabar.")
-    public boolean EnableStaminaBar = true;
-
     @SerialEntry(comment = "Whether to enable jump when not in game.")
     public boolean EnableJumpNotInGame = false;
 
